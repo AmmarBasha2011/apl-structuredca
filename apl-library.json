@@ -1,0 +1,20 @@
+{
+  "name": "structuredca",
+  "package": "structuredca",
+  "version": "1.0.0",
+  "title": "مكتبة structuredca — مكتبة structuredca للغة APL للغة APL",
+  "description": "مكتبة structuredca للغة APL. كلمات عربية للغة APL تلف حزمة structuredca.",
+  "entry": "structuredca_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "structuredca"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "structuredca"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-structuredca"
+}
