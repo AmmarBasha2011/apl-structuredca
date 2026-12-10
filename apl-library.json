@@ -3,7 +3,7 @@
  "package": "structuredca",
  "version": "1.0.0",
  "title": "مكتبة structuredca للغة APL",
- "description": "مكتبة structuredca للغة APL. كلمات عربية للغة APL تلف حزمة structuredca.",
+ "description": "تحليل الاقترانات الموجّه بالبنية البروتينية بأسماء عربية: المحاذاة والخرائط.",
  "entry": "structuredca_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
